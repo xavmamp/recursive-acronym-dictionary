@@ -1,0 +1,162 @@
+[
+    {
+        "id": "gnu",
+        "acronym": "GNU",
+        "expansion": "GNU's Not Unix",
+        "recursive_token": "GNU",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1983,
+        "description": "A free software operating system project started by Richard Stallman."
+    },
+    {
+        "id": "wine",
+        "acronym": "WINE",
+        "expansion": "WINE Is Not an Emulator",
+        "recursive_token": "WINE",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1993,
+        "description": "A compatibility layer capable of running Windows applications on POSIX-compliant operating systems."
+    },
+    {
+        "id": "php",
+        "acronym": "PHP",
+        "expansion": "PHP: Hypertext Preprocessor",
+        "recursive_token": "PHP",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1997,
+        "description": "A popular general-purpose scripting language especially suited to web development."
+    },
+    {
+        "id": "yaml",
+        "acronym": "YAML",
+        "expansion": "YAML Ain't Markup Language",
+        "recursive_token": "YAML",
+        "type": "direct",
+        "category": "Computing",
+        "year": 2001,
+        "description": "A human-readable data-serialization language commonly used for configuration files."
+    },
+    {
+        "id": "pip",
+        "acronym": "pip",
+        "expansion": "pip Installs Packages",
+        "recursive_token": "pip",
+        "type": "direct",
+        "category": "Computing",
+        "year": 2008,
+        "description": "The standard package-management system used to install and manage software packages written in Python."
+    },
+    {
+        "id": "curl",
+        "acronym": "cURL",
+        "expansion": "Curl URL Request Library",
+        "recursive_token": "Curl",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1998,
+        "description": "A command-line tool and library for transferring data with URLs."
+    },
+    {
+        "id": "lame",
+        "acronym": "LAME",
+        "expansion": "LAME Ain't an MP3 Encoder",
+        "recursive_token": "LAME",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1998,
+        "description": "An open-source software encoder that converts audio into the MP3 file format."
+    },
+    {
+        "id": "rpm",
+        "acronym": "RPM",
+        "expansion": "RPM Package Manager",
+        "recursive_token": "RPM",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1997,
+        "description": "A free and open-source package management system used primarily on Red Hat-based Linux distributions."
+    },
+    {
+        "id": "png",
+        "acronym": "PNG",
+        "expansion": "PNG's Not GIF",
+        "recursive_token": "PNG",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1996,
+        "description": "An unofficial backronym for Portable Network Graphics, created as a patent-free replacement for GIF."
+    },
+    {
+        "id": "nano",
+        "acronym": "nano",
+        "expansion": "nano's ANOther editor",
+        "recursive_token": "nano",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1999,
+        "description": "A user-friendly command-line text editor for Unix-like computing systems."
+    },
+    {
+        "id": "eine",
+        "acronym": "EINE",
+        "expansion": "EINE Is Not EMACS",
+        "recursive_token": "EINE",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1978,
+        "description": "One of the earliest text editors written in Lisp for MIT Lisp machines."
+    },
+    {
+        "id": "zwei",
+        "acronym": "ZWEI",
+        "expansion": "ZWEI Was EINE Initially",
+        "recursive_token": "ZWEI",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1979,
+        "description": "The successor to EINE, playing on the German words for 'one' (eine) and 'two' (zwei)."
+    },
+    {
+        "id": "mung",
+        "acronym": "MUNG",
+        "expansion": "MUNG Until No Good",
+        "recursive_token": "MUNG",
+        "type": "direct",
+        "category": "Computing",
+        "year": 1960,
+        "description": "Hacker jargon meaning to make repeated, potentially destructive changes to data."
+    },
+    {
+        "id": "visa",
+        "acronym": "VISA",
+        "expansion": "VISA International Service Association",
+        "recursive_token": "VISA",
+        "type": "direct",
+        "category": "Business",
+        "year": 1976,
+        "description": "A global financial services corporation facilitating electronic funds transfers."
+    },
+    {
+        "id": "hurd",
+        "acronym": "HURD",
+        "expansion": "HIRD of Unix-Replacing Daemons",
+        "recursive_token": "HIRD",
+        "type": "mutual",
+        "category": "Computing",
+        "year": 1990,
+        "description": "The GNU microkernel, which forms a mutually recursive pair with HIRD."
+    },
+    {
+        "id": "hird",
+        "acronym": "HIRD",
+        "expansion": "HURD of Interfaces Representing Depth",
+        "recursive_token": "HURD",
+        "type": "mutual",
+        "category": "Computing",
+        "year": 1990,
+        "description": "The companion half to HURD, completing the mutually recursive definition."
+    }
+]
