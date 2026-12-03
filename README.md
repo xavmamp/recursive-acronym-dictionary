@@ -2,7 +2,7 @@
 
 A community-curated catalog of recursive acronyms—acronyms that refer to themselves in their own definitions—built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Neon PostgreSQL**.
 
-**Live Demo:** [Clich here](https://vercel.app](https://recursive-acronym-dictionary.vercel.app/)
+**Live Demo:** [Click here](https://recursive-acronym-dictionary.vercel.app/)
 
 ## Features
 
