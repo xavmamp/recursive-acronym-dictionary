@@ -1,6 +1,22 @@
-import acronymsData from "../data.json";
+import { neon } from "@neondatabase/serverless";
+import AddAcronymForm from "./AddAcronymForm";
 
-export default function Home() {
+interface Acronym {
+  id: string;
+  acronym: string;
+  expansion: string;
+  year: number;
+  description: string;
+}
+
+export default async function Home() {
+  const sql = neon(process.env.DATABASE_URL!);
+  const acronyms = (await sql`
+    select id, acronym, expansion, year, description
+    from acronyms
+    order by created_at desc, acronym asc
+  `) as Acronym[];
+
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900 p-8">
       <div className="max-w-4xl mx-auto">
@@ -13,8 +29,10 @@ export default function Home() {
           </p>
         </header>
 
+        <AddAcronymForm />
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {acronymsData.map((item) => (
+          {acronyms.map((item) => (
             <article
               key={item.id}
               className="p-5 bg-white rounded-xl border border-slate-200 shadow-sm"
