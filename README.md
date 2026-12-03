@@ -1,12 +1,14 @@
 # Recursive Acronym Dictionary
 
-An interactive dictionary and explorer for recursive acronyms—acronyms that refer to themselves in their own definitions—built with **Next.js**, **TypeScript**, and **Tailwind CSS**.
+A community-curated catalog of recursive acronyms—acronyms that refer to themselves in their own definitions—built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Neon PostgreSQL**.
+
+**Live Demo:** [recursive-acronym-dictionary.vercel.app](https://vercel.app)
 
 ## Features
 
-- **Curated Dataset (`data.json`):** Includes classic direct and mutually recursive acronyms (such as GNU, WINE, YAML, and HURD/HIRD).
-- **Interactive Expansion *(Coming Soon)*:** Click a recursive acronym inside its own definition to expand it infinitely.
-- **Search & Filter *(Coming Soon)*:** Filter entries by domain or recursion type.
+- **Live PostgreSQL Catalog:** Stores classic direct and mutually recursive acronyms (such as GNU, WINE, YAML, and HURD/HIRD) in [Neon](https://neon.tech) serverless Postgres.
+- **Community Submissions:** Visitors can submit missing recursive acronyms directly through the web form.
+- **Server-Side Recursion Validation:** Automatically verifies that a submitted expansion contains the acronym before saving it to the database.
 
 ## Getting Started
 
@@ -16,16 +18,26 @@ An interactive dictionary and explorer for recursive acronyms—acronyms that re
    npm install
    ```
 
-2. **Run the development server:**
+2. **Set up environment variables:**
+
+   Create a `.env.local` file in the root directory and add your PostgreSQL connection string:
+
+   ```env
+   DATABASE_URL="postgresql://user:password@host/dbname?sslmode=require"
+   ```
+
+3. **Run the development server:**
 
    ```bash
    npm run dev
    ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser to view the app.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to view the app.
 
 ## Project Structure
 
-- `app/page.tsx` — Main dictionary UI and card grid
+- `app/page.tsx` — Server Component that fetches and renders acronyms from Neon
+- `app/AddAcronymForm.tsx` — Client Component form for submitting new entries
+- `app/actions.ts` — Server Action handling recursive validation and database inserts
 - `app/globals.css` — Tailwind CSS entry point
-- `data.json` — Structured dataset of recursive acronyms
+- `db/data.json` — Reference dataset of classic recursive acronyms
